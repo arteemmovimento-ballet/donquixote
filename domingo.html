@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programação de Domingo — Don Quixote e Divertissement</title>
+<meta name="theme-color" content="#b5272d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#1b1b1b;color:#fff;font:16px/1.5 Inter,"Helvetica Neue",Arial,sans-serif}
+header{position:sticky;top:0;z-index:2;background:#b5272d;box-shadow:0 2px 10px rgba(0,0,0,.35)}
+.bar{max-width:900px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:8px 12px}
+a.voltar{display:flex;align-items:center;gap:6px;min-height:44px;padding:0 14px 0 8px;border-radius:22px;background:#fff;color:#7a1419;font-weight:800;text-decoration:none;font-size:15px;flex:none}
+a.voltar:focus-visible{outline:3px solid #fff;outline-offset:2px}
+a.voltar svg{width:20px;height:20px}
+.titulo{min-width:0;line-height:1.2}
+.titulo strong{display:block;font-size:17px}
+.titulo span{display:block;font-size:13px;opacity:.9}
+main{max-width:900px;margin:0 auto;padding:12px 10px 20px;display:grid;gap:12px}
+main a{display:block;background:#fff;box-shadow:0 4px 16px rgba(0,0,0,.45)}
+main img{display:block;width:100%;height:auto}
+.dica{text-align:center;font-size:13px;color:#bbb;margin:0}
+.fim{max-width:900px;margin:0 auto;padding:8px 10px 40px}
+.fim a{display:flex;justify-content:center;align-items:center;gap:8px;min-height:56px;border-radius:14px;background:#b5272d;color:#fff;font-weight:800;text-decoration:none;font-size:17px}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <a class="voltar" href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Voltar</a>
+  <div class="titulo"><strong>Domingo</strong><span>20 de dezembro · 19h</span></div>
+</div></header>
+<main>
+  <p class="dica">Toque numa página para ver em tamanho máximo</p>
+  <a href="img/capa-hd.jpg"><img src="img/capa.jpg" alt="Capa do espetáculo" width="1400" height="2059"></a>
+  <a href="img/dom-1-hd.jpg"><img src="img/dom-1.jpg" alt="Programação de domingo — 1ª e 2ª parte" width="1400" height="2055" loading="lazy"></a>
+  <a href="img/dom-2-hd.jpg"><img src="img/dom-2.jpg" alt="Programação de domingo — continuação e bailarinos" width="1400" height="2055" loading="lazy"></a>
+  <a href="img/agradecimentos-hd.jpg"><img src="img/agradecimentos.jpg" alt="Agradecimentos" width="1400" height="2063" loading="lazy"></a>
+</main>
+<div class="fim"><a href="./">Escolher outro dia</a></div>
+</body>
+</html>
